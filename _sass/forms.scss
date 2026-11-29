@@ -16,7 +16,7 @@
 
 .button.alt a {
 	background-color: hwb(200 1% 72% / 0.6);
-	// border: 2px solid hsl(0, 0%, 100%);
+	border: 2px solid #ffa74d; // same light orange as the active menu item (navigation.scss)
 	color: hsl(0, 0%, 100%);
 }
 
